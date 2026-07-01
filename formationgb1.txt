@@ -1,2 +1,7 @@
+
 1er jour: formation IA generative est valide
 2eme jour: Formation machine learning
+
+Liste des absences des etudiants GB1 en formation IA generative
+Liste des absences tudiants GB1 en formation machine learning
+
